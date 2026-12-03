@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7ee">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Preview Flour &amp; Fire, a Springfield, Illinois café trailer inspired by Millionaire’s Roast and Homemade Passions by Bryce.">
+  <title>Flour &amp; Fire | Coffee &amp; baked goods in Springfield, Illinois</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/flame.svg">
+  <link rel="preload" href="./fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="#top" aria-label="Flour and Fire home">
+        <img src="../assets/flame.svg" width="29" height="37" alt="">
+        <span>Flour <i>&amp;</i> Fire</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span class="menu-icon" aria-hidden="true"></span><span>Menu</span>
+      </button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#menu">Menu preview</a>
+        <a href="#makers">Our roots</a>
+        <a class="nav-visit" href="#visit">Find the trailer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero-photo">
+        <source media="(max-width: 44rem)" srcset="../assets/coffee-and-cookies-mobile.webp" width="800" height="510">
+        <img src="../assets/coffee-and-cookies.webp" width="1920" height="806"
+             alt="A green cup of coffee with latte art beside two chocolate chunk cookies." fetchpriority="high">
+      </picture>
+      <div class="wrap hero-inner">
+        <p class="place">Springfield, Illinois</p>
+        <h1 id="hero-title">Coffee, cacao<br><em>&amp; baked goods.</em></h1>
+        <p class="hero-intro">A café trailer in the making, inspired by a Springfield roastery and a Riverton bakery.</p>
+        <a class="button" href="#menu">Explore the menu</a>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap menu-layout">
+        <div class="menu-intro">
+          <h2 id="menu-title">Menu <em>preview</em></h2>
+          <p>Here’s what we’re planning to serve when the trailer opens.</p>
+          <div class="filters" role="group" aria-label="Filter menu preview" hidden>
+            <button type="button" aria-pressed="true" data-filter="all" aria-controls="menu-items">All</button>
+            <button type="button" aria-pressed="false" data-filter="drinks" aria-controls="menu-items">Drinks</button>
+            <button type="button" aria-pressed="false" data-filter="bakes" aria-controls="menu-items">Bakes</button>
+          </div>
+          <span class="visually-hidden" id="filter-status" role="status"></span>
+        </div>
+        <ul class="menu-items" id="menu-items" aria-label="Planned menu items">
+          <li data-category="drinks">
+            <h3>Drip coffee</h3>
+            <p>A cup of batch-brewed coffee for the morning commute.</p>
+          </li>
+          <li data-category="drinks">
+            <h3>Espresso drinks</h3>
+            <p>A shot of espresso on its own or paired with steamed milk.</p>
+          </li>
+          <li data-category="drinks">
+            <h3>Drinking chocolate</h3>
+            <p>Cacao whisked into warm milk, inspired by Millionaire’s Roast.</p>
+          </li>
+          <li data-category="bakes">
+            <h3>Baked goods</h3>
+            <p>Something sweet to go with your cup. The opening bake list is still taking shape.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="roots" id="makers" aria-labelledby="makers-title">
+      <div class="wrap">
+        <div class="roots-heading">
+          <h2 id="makers-title">Our <em>roots</em></h2>
+          <p>While we prepare for our first stop, you can visit the two central Illinois businesses that inspired the trailer.</p>
+        </div>
+        <div class="makers">
+          <article class="maker roaster">
+            <img class="maker-photo" src="../assets/roast-maker.webp" width="1280" height="853"
+                 alt="A pouch of Millionaire’s Roast drinking chocolate on a walnut table." loading="lazy">
+            <p class="maker-place">Springfield, Illinois</p>
+            <h3>Millionaire’s Roast</h3>
+            <p class="maker-story">Maximiliano Gomez roasts coffee and cacao in small batches. For the roastery’s classic drinking chocolate, Ecuadorian cacao and cane sugar spend about a day in the stone grinder.</p>
+            <a class="maker-link" href="https://millionairesroast.com/">Visit the roastery</a>
+          </article>
+          <article class="maker bakery">
+            <img class="maker-photo" src="../assets/bryce-maker.webp" width="450" height="600"
+                 alt="Bryce’s fruit-filled pastries drizzled with icing and arranged on a white platter." loading="lazy">
+            <p class="maker-place">Riverton, Illinois</p>
+            <h3>Homemade Passions by Bryce</h3>
+            <p class="maker-story">Alongside custom cakes and hand-decorated cookies, Bryce’s Riverton bakery makes everyday treats like these fruit-filled pastries, finished with a drizzle of icing.</p>
+            <a class="maker-link" href="https://homemadepassionsbybryce.com/">Visit the bakery</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-inner">
+        <h2 id="visit-title">Find the <em>trailer</em></h2>
+        <div class="visit-details">
+          <h3>Coming to Springfield, Illinois</h3>
+          <p>We’re planning our first stop. Check back here for the opening date, location, and service hours.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#top" aria-label="Flour and Fire home">
+        <img src="../assets/flame.svg" width="24" height="30" alt="">
+        <span>Flour <i>&amp;</i> Fire</span>
+      </a>
+      <a class="back-link" href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
