@@ -20,6 +20,12 @@
   color: var(--charcoal);
   font: 400 clamp(1.05rem, 1.5vw, 1.2rem)/1.55 var(--sans);
 }
+.story-intro p + p { margin-top: .85rem; }
+.story-intro .story-signature {
+  margin-top: 1.1rem;
+  color: var(--evergreen);
+  font: italic 1.3rem/1.35 var(--serif);
+}
 .makers {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
