@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7ee">
+  <meta name="description" content="Find monthly appearances, locations, and service hours for the Flour &amp; Fire café trailer around Springfield, Illinois.">
+  <title>Monthly appearances | Flour &amp; Fire Mobile Café</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/flour-and-fire-mark.svg">
+  <link rel="stylesheet" href="../styles.css?v=pages">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./calendar.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to appearances</a>
+  <header class="masthead">
+    <a class="brand-home" href="../" aria-label="Flour and Fire home">
+      <img class="brand-signature" src="../assets/flour-and-fire-wordmark.svg" width="220" height="51" alt="Flour and Fire">
+    </a>
+    <p class="location">Springfield, Illinois</p>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../">Home</a>
+      <a href="../menu/">Menu</a>
+      <a href="./" aria-current="page">Appearances</a>
+      <a href="../our-story/">Our Story</a>
+    </nav>
+  </header>
+  <main class="appearances-page" id="main" tabindex="-1">
+    <div class="appearances-intro">
+      <h1>Trailer <em>appearances</em></h1>
+      <p>Find our café trailer in and around Springfield, Illinois. All times are Central.</p>
+    </div>
+    <p id="schedule-fallback"><a href="./stops.html">See all confirmed trailer dates and locations</a></p>
+    <div class="calendar-layout" id="calendar" hidden>
+      <section aria-labelledby="month-heading">
+        <div class="month-heading">
+          <h2 id="month-heading" aria-live="polite" aria-atomic="true"></h2>
+          <div class="month-controls" role="group" aria-label="Choose a month">
+            <button type="button" id="previous" aria-label="Previous month">Previous</button>
+            <button type="button" id="current">This month</button>
+            <button type="button" id="next" aria-label="Next month">Next</button>
+          </div>
+        </div>
+        <table class="month-grid" aria-labelledby="month-heading">
+          <thead><tr>
+            <th scope="col" abbr="Sunday">Sun</th><th scope="col" abbr="Monday">Mon</th>
+            <th scope="col" abbr="Tuesday">Tue</th><th scope="col" abbr="Wednesday">Wed</th>
+            <th scope="col" abbr="Thursday">Thu</th><th scope="col" abbr="Friday">Fri</th>
+            <th scope="col" abbr="Saturday">Sat</th>
+          </tr></thead>
+          <tbody id="days"></tbody>
+        </table>
+      </section>
+      <section class="agenda" aria-labelledby="agenda-heading">
+        <h2 id="agenda-heading">Stops this month</h2>
+        <p id="empty-month"></p>
+        <ol class="stop-list" id="monthly-stops"></ol>
+        <button type="button" id="next-stop" hidden></button>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

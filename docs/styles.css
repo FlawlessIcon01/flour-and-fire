@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("./draft/fonts/dm-sans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --paper: #fbf7ee;
@@ -7,6 +14,7 @@
   --blush: #efd6cd;
   --gold: #d4b577;
   --serif: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --sans: "DM Sans", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -17,6 +25,24 @@ body {
   color: var(--evergreen);
   background: var(--paper);
   font-family: var(--serif);
+}
+
+.skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: absolute;
+  z-index: 2;
+  top: .5rem;
+  left: 1rem;
+  padding: .7rem 1rem;
+  background: var(--paper);
+  color: var(--evergreen);
 }
 
 .masthead, .welcome, .end-rule {
@@ -47,6 +73,7 @@ body {
 
 .site-nav {
   display: flex;
+  flex-wrap: wrap;
   gap: clamp(.8rem, 2.5vw, 2rem);
   font: 600 1rem/1.4 system-ui, sans-serif;
 }
@@ -54,6 +81,7 @@ body {
 .site-nav a {
   color: var(--evergreen);
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .site-nav a:hover, .site-nav a[aria-current="page"] {
@@ -172,6 +200,8 @@ h1 em { display: block; color: var(--rose); font-weight: 400; }
 
 @media (max-width: 45rem) {
   .masthead, .welcome, .end-rule { width: min(88%, 32rem); }
+  .masthead { flex-wrap: wrap; gap: .25rem .6rem; padding-block: 1rem .45rem; }
+  .masthead .site-nav { flex-basis: 100%; justify-content: space-between; gap: 0 .45rem; }
   .welcome { grid-template-columns: 1fr; gap: 2.7rem; padding: 2.8rem 0 2rem; }
   .opening { margin-bottom: 1.2rem; }
   h1 { font-size: clamp(4.2rem, 15.6vw, 6.3rem); line-height: .98; }
@@ -182,11 +212,11 @@ h1 em { display: block; color: var(--rose); font-weight: 400; }
   .seal { left: -1.2rem; bottom: 1rem; width: clamp(7.5rem, 29vw, 9rem); }
 }
 
-@media (max-width: 35rem) {
+@media (min-width: 45.01rem) and (max-width: 52rem), (max-width: 23rem) {
   .masthead .location { display: none; }
 }
 
 @media (max-width: 22rem) {
-  .masthead { flex-wrap: wrap; gap: .65rem; }
+  .site-nav { font-size: .9375rem; }
   h1 { font-size: 3.7rem; }
 }

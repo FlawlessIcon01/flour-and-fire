@@ -1,0 +1,77 @@
+.appearances-page {
+  width: min(88%, 66rem);
+  margin: 0 auto;
+  padding-block: clamp(2rem, 4vw, 4rem) clamp(3rem, 6vw, 6rem);
+}
+.appearances-page [hidden] { display: none; }
+.appearances-page a { color: var(--evergreen); text-underline-offset: .2em; }
+.appearances-page :focus-visible { outline: 3px solid var(--rose); outline-offset: 3px; }
+.appearances-page h1 {
+  font-size: clamp(3rem, 7vw, 6.4rem);
+  line-height: 1;
+}
+.appearances-page h1 em { display: inline; }
+.appearances-intro {
+  padding-bottom: clamp(1.4rem, 3vw, 2.7rem);
+  border-bottom: 1px solid var(--gold);
+}
+.appearances-intro p, #schedule-fallback, .agenda p, .schedule-list-page p, .schedule-list-page > a {
+  font: 400 1rem/1.6 var(--sans);
+}
+.appearances-intro p { margin: .8rem 0 0; color: #504c41; }
+.calendar-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  padding-top: clamp(1.6rem, 3vw, 2.6rem);
+}
+.month-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem; margin-bottom: .8rem; }
+.calendar-layout h2 { margin: 0; font-size: clamp(1.65rem, 2.6vw, 2.4rem); line-height: 1.12; font-weight: 400; letter-spacing: -.035em; }
+.month-controls { display: flex; gap: .25rem; }
+.month-controls button, #next-stop {
+  min-height: 44px;
+  padding: .45rem .55rem;
+  color: var(--evergreen);
+  border: 1px solid #c1b396;
+  border-radius: 3px;
+  background: transparent;
+  font: 600 .9rem/1.3 var(--sans);
+  cursor: pointer;
+}
+.month-controls button:hover { background: #efe7d8; }
+.month-grid { width: 100%; table-layout: fixed; border-collapse: collapse; text-align: center; font-family: var(--sans); font-variant-numeric: tabular-nums; }
+.month-grid th { border-bottom: 1px solid #ad9774; padding-block: .5rem; color: #645b4b; font-size: .88rem; font-weight: 600; }
+.month-grid td { border-bottom: 1px solid #ded2be; height: clamp(2.85rem, 4vw, 3.35rem); padding: 0; }
+.month-grid td :is(span, a) { display: inline-grid; place-items: center; min-width: 2rem; min-height: 2rem; border-radius: 50%; }
+.month-grid td a { color: var(--paper); background: var(--evergreen); font-weight: 650; }
+.month-grid [aria-current="date"] { outline: 1px solid var(--rose); outline-offset: 2px; }
+.agenda {
+  padding: clamp(1.45rem, 3vw, 2.2rem);
+  border-top: 3px solid var(--gold);
+  color: var(--paper);
+  background: var(--evergreen);
+}
+.agenda p { margin: .9rem 0 0; }
+.stop-list { margin: 0; padding: 0; list-style: none; }
+.stop-list li { padding-block: 1rem; border-bottom: 1px solid currentColor; scroll-margin-top: 1rem; }
+.stop-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.stop-list strong { display: block; margin: .2rem 0; font: 500 1.4rem/1.15 var(--serif); }
+.stop-list time { font: 600 .94rem/1.45 var(--sans); }
+.stop-list li p { margin: .3rem 0 0; }
+.agenda .stop-list a { color: var(--paper); }
+.agenda :focus-visible { outline-color: var(--gold); }
+#next-stop { margin-top: 1rem; border-color: var(--gold); color: var(--paper); }
+#next-stop:hover { background: #1a3931; }
+.schedule-list-page h1 { margin: 1.7rem 0; }
+#confirmed-stops:has(li) + .no-stops { display: none; }
+@media (max-width: 48rem) {
+  .calendar-layout { grid-template-columns: minmax(0, 1fr); }
+  .appearances-page { width: min(88%, 38rem); }
+}
+@media (max-width: 35rem) {
+  .appearances-page h1 { font-size: clamp(2.6rem, 9.9vw, 3.5rem); }
+  .month-heading { align-items: start; flex-direction: column; }
+  .month-controls { gap: .45rem; }
+  .month-controls button { padding-inline: .8rem; }
+}
