@@ -1,0 +1,128 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("../draft/fonts/dm-sans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+.skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: absolute;
+  z-index: 2;
+  top: .5rem;
+  left: 1rem;
+  background: var(--paper);
+  color: var(--evergreen);
+  padding: .7rem 1rem;
+}
+
+.menu-page {
+  --sans: "DM Sans", system-ui, sans-serif;
+  --rule: #d9cbaf;
+  width: min(88%, 66rem);
+  margin: 0 auto;
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+}
+.menu-cover {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 4rem);
+  padding-block: clamp(1.5rem, 3vw, 2.8rem);
+  border-bottom: 1px solid var(--gold);
+}
+.menu-title .opening { margin-bottom: .7rem; }
+.menu-title h1 {
+  font-size: clamp(3.8rem, 7vw, 6.4rem);
+  line-height: .98;
+}
+.menu-title h1 em { display: inline; }
+.menu-note, .small-note, .cacao p {
+  color: #504c41;
+  font: 400 1rem/1.5 var(--sans);
+}
+.menu-note { max-width: 28ch; margin: .9rem 0 0; }
+.cover-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.45;
+  object-fit: cover;
+  object-position: 78% 58%;
+  border-radius: .2rem;
+}
+.price-board {
+  display: grid;
+  grid-template-columns: 1.1fr .95fr;
+  align-items: start;
+  gap: clamp(2rem, 6vw, 6rem);
+  margin-top: clamp(1.6rem, 3.6vw, 3.25rem);
+}
+.price-board > div { min-width: 0; }
+.price-board h2 {
+  margin: 0 0 .85rem;
+  font-size: clamp(2.05rem, 3.3vw, 3.15rem);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -.045em;
+}
+.price-board h2 i { color: var(--rose); }
+.price-board table, .menu-list {
+  width: 100%;
+  margin: 0;
+  font: 500 1.05rem/1.4 var(--sans);
+  color: var(--charcoal);
+  font-variant-numeric: tabular-nums;
+}
+.price-board table { border-collapse: collapse; }
+.price-board th, .price-board td, .menu-list > div {
+  padding: .65rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.price-board th { text-align: left; font-weight: inherit; }
+.price-board thead th {
+  color: var(--evergreen);
+  border-color: #aa9677;
+  font: 650 .91rem/1.4 var(--sans);
+}
+.price-board th:not(:first-child), .price-board td {
+  padding-left: .65rem;
+  text-align: right;
+  white-space: nowrap;
+}
+.price-board td, .menu-list dd { color: var(--evergreen); }
+.menu-list > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .8rem;
+}
+.menu-list dd { margin: 0; white-space: nowrap; }
+.espresso > div { justify-content: flex-start; gap: .65rem; padding-top: 1rem; border: 0; }
+.extras, .bakery { margin-top: 2rem; }
+.extras h3 { margin: 0; font-size: 1.5rem; font-weight: 400; }
+.small-note { margin: .65rem 0 0; }
+.cacao { padding: clamp(1.2rem, 2.3vw, 2rem); background: #24473f; color: var(--paper); }
+.price-board .cacao h2 { font-size: clamp(1.9rem, 3.2vw, 2.7rem); }
+.cacao h2 i { color: #ebcb94; }
+.cacao .menu-list, .cacao .menu-list dd, .cacao p { color: var(--paper); }
+.cacao .menu-list > div { padding: 0; border: 0; }
+.serving { display: inline-block; white-space: nowrap; margin-left: .3rem; color: #efdaa9; font-size: .92rem; }
+.cacao p { margin: .55rem 0 0; }
+.bakery .small-note { margin: -.25rem 0 .35rem; }
+
+@media (max-width: 45rem) {
+  .menu-page { width: min(88%, 32rem); }
+  .menu-cover { grid-template-columns: 1fr; gap: 1.2rem; }
+  .menu-title .opening { margin-bottom: .55rem; }
+  .menu-note { max-width: none; }
+  .cover-photo img { aspect-ratio: 2.25; object-position: 50% 40%; }
+  .price-board { grid-template-columns: 1fr; gap: 1.8rem; }
+}

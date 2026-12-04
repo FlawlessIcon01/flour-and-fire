@@ -39,6 +39,34 @@ body {
   height: auto;
 }
 
+.masthead .brand-home, .site-nav a, .menu-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.site-nav {
+  display: flex;
+  gap: clamp(.8rem, 2.5vw, 2rem);
+  font: 600 1rem/1.4 system-ui, sans-serif;
+}
+
+.site-nav a {
+  color: var(--evergreen);
+  text-decoration: none;
+}
+
+.site-nav a:hover, .site-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--rose);
+  text-underline-offset: .4em;
+}
+
+.masthead a:focus-visible, .menu-cta:focus-visible {
+  outline: 3px solid var(--rose);
+  outline-offset: 4px;
+}
+
 .location {
   margin: 0;
   color: var(--evergreen);
@@ -87,6 +115,18 @@ h1 em { display: block; color: var(--rose); font-weight: 400; }
   color: var(--charcoal);
   font: 400 clamp(1rem, 1.45vw, 1.18rem)/1.65 system-ui, sans-serif;
 }
+
+.menu-cta {
+  margin-top: 1.25rem;
+  padding: .6rem 1.2rem;
+  border-radius: 3px;
+  background: var(--evergreen);
+  color: var(--paper);
+  font: 600 1rem/1.4 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.menu-cta:hover { background: #19372f; }
 
 .picture {
   position: relative;
@@ -140,6 +180,10 @@ h1 em { display: block; color: var(--rose); font-weight: 400; }
   .picture { width: 88%; }
   .portrait { aspect-ratio: 1.13; }
   .seal { left: -1.2rem; bottom: 1rem; width: clamp(7.5rem, 29vw, 9rem); }
+}
+
+@media (max-width: 35rem) {
+  .masthead .location { display: none; }
 }
 
 @media (max-width: 22rem) {
