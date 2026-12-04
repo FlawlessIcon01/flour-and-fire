@@ -52,10 +52,9 @@ h2 em { color: var(--rose); font-weight: 400; }
 .masthead { background: var(--paper); color: var(--green); }
 .masthead-inner, .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
 .masthead-inner { min-height: 4.85rem; }
-.wordmark { display: inline-flex; align-items: center; gap: .48rem; text-decoration: none; white-space: nowrap; }
-.wordmark span { font: 570 clamp(1.55rem, 2.1vw, 2.05rem)/1.1 var(--serif); letter-spacing: -.065em; }
-.wordmark i { color: var(--rose); font-weight: 430; }
-.wordmark img { display: block; height: 2rem; width: auto; }
+.brand-home { display: inline-flex; align-items: center; min-height: 44px; }
+.brand-signature { display: block; width: clamp(10rem, 19vw, 13.75rem); height: auto; }
+.brand-seal { display: block; width: clamp(8.5rem, 12vw, 10rem); height: auto; }
 nav { display: flex; align-items: center; gap: clamp(1.3rem, 3vw, 3.5rem); }
 nav a, .button, .nav-toggle, .maker-link, .back-link { font-size: .96rem; font-weight: 630; }
 nav a { padding-block: .65rem; text-decoration: none; }
@@ -114,8 +113,6 @@ h1 em { font-weight: 390; color: #edcdb1; }
 .visit-details { border-left: 1px solid #a86b57; padding-left: clamp(1.25rem, 3vw, 3.5rem); }
 .visit-details p { margin-top: .6rem; max-width: 45ch; }
 .footer-inner { padding-block: 1.6rem; color: var(--green); }
-footer .wordmark span { font-size: 1.45rem; }
-footer .wordmark img { height: 1.6rem; }
 .back-link { display: inline-flex; align-items: center; min-height: 44px; }
 
 @media (min-width: 44.01rem) and (max-width: 57rem) {
@@ -127,7 +124,6 @@ footer .wordmark img { height: 1.6rem; }
 @media (max-width: 44rem) {
   .wrap { width: min(calc(100% - 2.5rem), 34rem); }
   .masthead-inner { min-height: 4.1rem; flex-wrap: wrap; gap: 0 .8rem; padding-block: .6rem; }
-  .wordmark img { height: 1.8rem; }
   nav { flex-basis: 100%; flex-wrap: wrap; gap: .3rem 1rem; border-top: 1px solid var(--line); padding-block: .5rem .15rem; margin-top: .2rem; }
   nav a { min-height: 44px; display: inline-flex; align-items: center; }
   nav .nav-visit { padding: .4rem .75rem; }

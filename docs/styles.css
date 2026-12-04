@@ -33,25 +33,11 @@ body {
   border-bottom: 1px solid var(--gold);
 }
 
-.wordmark {
-  display: flex;
-  align-items: baseline;
-  gap: .2em;
-  font-size: clamp(1.35rem, 2.1vw, 2rem);
-  font-weight: 700;
-  letter-spacing: -.055em;
-  line-height: 1;
-  white-space: nowrap;
+.brand-signature {
+  display: block;
+  width: clamp(9rem, 24vw, 13.75rem);
+  height: auto;
 }
-
-.wordmark img {
-  width: .95em;
-  height: 1.25em;
-  align-self: center;
-  margin-right: .13em;
-}
-
-.wordmark i { color: var(--rose); font-weight: 400; }
 
 .location {
   margin: 0;
@@ -132,21 +118,13 @@ h1 em { display: block; color: var(--rose); font-weight: 400; }
 .seal {
   position: absolute;
   left: -1.8rem;
-  bottom: 1.8rem;
-  display: grid;
-  place-items: center;
-  width: clamp(4.2rem, 7.4vw, 6.6rem);
-  aspect-ratio: 1;
-  border: .35rem solid var(--blush);
+  bottom: 1.5rem;
+  width: clamp(8rem, 12.5vw, 11.25rem);
+  height: auto;
   border-radius: 50%;
-  background: var(--blush);
-  box-shadow: inset 0 0 0 1px var(--rose);
-  color: var(--rose);
-  transform: rotate(-10deg);
+  background: var(--paper);
+  box-shadow: 0 2px 8px rgb(28 23 16 / .15);
 }
-
-.seal span { font-size: clamp(1.45rem, 2.8vw, 2.55rem); letter-spacing: -.1em; }
-.seal i { font-size: .62em; margin-inline: .04em; }
 
 .end-rule { display: flex; align-items: center; gap: .85rem; padding-bottom: 1.5rem; }
 .end-rule::before, .end-rule::after { content: ""; flex: 1; border-top: 1px solid var(--gold); }
@@ -161,7 +139,7 @@ h1 em { display: block; color: var(--rose); font-weight: 400; }
   .intro { margin-top: 1rem; }
   .picture { width: 88%; }
   .portrait { aspect-ratio: 1.13; }
-  .seal { left: -1.35rem; bottom: 1rem; }
+  .seal { left: -1.2rem; bottom: 1rem; width: clamp(7.5rem, 29vw, 9rem); }
 }
 
 @media (max-width: 22rem) {
